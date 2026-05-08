@@ -1,16 +1,24 @@
-## Hi there 👋
+# Стэйси Лайт | AI-Assisted Fullstack Developer
 
-<!--
-**stacylitezz16/stacylitezz16** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Создаю адаптивные веб-проекты, совмещая разработку, дизайн и AI-assisted workflow.
 
-Here are some ideas to get you started:
+Люблю нестандартные решения, живые интерфейсы и проекты, которые выглядят и ощущаются мощно.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Stack
+- HTML / CSS
+- JavaScript
+- Java
+- Git / GitHub
+- Figma
+
+## Projects
+### Psychologist Landing Page
+Большой адаптивный лендинг с интерактивными элементами, формами обратной связи и настройкой домена.
+
+### Finance Telegram Bot
+Telegram-бот для учета финансов и автоматизации подсчетов.
+
+## Contacts
+- GitHub: ...
+- Telegram: ...
+- Portfolio: ...
